@@ -4,6 +4,13 @@
 
 <br />
 
+<!-- DYNAMIC SVG HUD DASHBOARD -->
+<div align="center">
+  <img src="./hud.svg" alt="Cyber HUD Dashboard" width="100%" />
+</div>
+
+<br />
+
 <div align="center">
   <a href="https://orcid.org/0009-0002-4270-8229">
     <img src="https://img.shields.io/badge/ORCID-0009--0002--4270--8229-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID ID" />
@@ -18,142 +25,71 @@
 
 ---
 
-### 🖥️ `$ cat profile.json`
+### 🖥️ `$ ssh guest@arunkumarmeda27.dev`
 
-<!-- FUTURISTIC VS CODE / TERMINAL MOCKUP -->
-```json
-{
-  "developer": "Arun Kumar Meda",
-  "alias": "arunkumarmeda27",
-  "fields": [
-    "Cybersecurity / Secure Coding",
-    "Full Stack Development",
-    "Data Analytics & Machine Learning"
-  ],
-  "orcid": "0009-0002-4270-8229",
-  "motto": "Building secure, scalable, and data-driven solutions for the next generation.",
-  "core_competencies": {
-    "languages": ["JavaScript", "Python", "SQL", "HTML5", "CSS3"],
-    "frameworks": ["FastAPI", "React", "Node.js", "Express.js"],
-    "security_tools": ["Wireshark", "Nmap", "Burp Suite", "Metasploit"],
-    "databases": ["MySQL", "PostgreSQL", "Firebase"]
-  }
-}
+```bash
+Guest handshake successful.
+Establishing secure tunnel... Done.
+Welcome to Meda Core Node [Version 4.2-Secure]
+Type 'help' for available directives.
+
+guest@arunkumarmeda27:~$ cat info.txt
+```
+
+> **Arun Kumar Meda**
+> *Aspiring Software Engineer & Cybersecurity Analyst*
+> 
+> "I build secure, data-driven full-stack web platforms and telemetry pipelines. My research focus bridges automated vulnerability analysis (SAST/DAST) with satellite and neural ML telemetry."
+
+```bash
+guest@arunkumarmeda27:~$ ls -la ./projects
+```
+
+| Permissions | Entity Name | Frameworks / Tech | Objective |
+| :--- | :--- | :--- | :--- |
+| `drwxr-xr-x` | [🛡️ code-rakshak](https://github.com/arunkumarmeda27/code-rakshak) | `React` `FastAPI` `AI/LLM` | Static/dynamic analysis platform auditing code security & fairness. |
+| `drwxr-xr-x` | [🌾 namma-raitha](https://github.com/arunkumarmeda27/namma-raitha) | `React` `Node.js` `FastAPI` | Satellite telemetry & ML crop recommendation pipeline for farmers. |
+| `drwxr-xr-x` | [🎓 dsce-mini-project](https://github.com/arunkumarmeda27/dsce-mini-project) | `React` `FastAPI` `Firebase` | University portal tracking academic guide and team allocations. |
+| `drwxr-xr-x` | [🏨 Hostel-Management](https://github.com/arunkumarmeda27/Hostel-Management-System) | `React` `Node.js` `MySQL` | Relational DBMS dashboard orchestrating onboarding & rooms telemetry. |
+
+```bash
+guest@arunkumarmeda27:~$ ./show_skills.sh --visual
+```
+
+#### 🛠️ Tech Stack matrix
+
+```yaml
+Frontend Core:
+  - React.js
+  - JavaScript (ES6+)
+  - Tailwind CSS
+  - HTML5 / CSS3
+
+Backend Core & DBs:
+  - FastAPI / Python
+  - Node.js / Express
+  - Relational SQL (MySQL, PostgreSQL)
+  - NoSQL (Firebase, MongoDB)
+
+Security & Data Analytics:
+  - Network Telemetry: Wireshark, Nmap
+  - Web Security Audit: Burp Suite, Secure Headers
+  - Data Processing: Pandas, NumPy
 ```
 
 ---
 
-### ⚔️ System Terminal Overview (`neofetch`)
+### 🔒 Active CTF Challenge: *Decrypt the Handshake*
 
-<table align="center" width="100%">
-  <tr>
-    <td width="35%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/Q81NCSY6Y0gBq/giphy.gif" width="160" alt="Cyber Grid" />
-    </td>
-    <td width="65%" valign="top">
-      <pre>
-<b>arunkumarmeda27@github</b>
-----------------------
-<b>OS</b>: Arch Linux x86_64 (Custom Kernel)
-<b>Shell</b>: zsh 5.9
-<b>Uptime</b>: 24/7 (Coding & Scanning)
-<b>Editor</b>: VS Code / Neovim
-<b>Focus</b>: Cybersecurity & Full-Stack Systems
-<b>Current Project</b>: <a href="https://github.com/arunkumarmeda27/code-rakshak">Code Rakshak (AI Vulnerability Scanner)</a>
-<b>ORCID</b>: <a href="https://orcid.org/0009-0002-4270-8229">0009-0002-4270-8229</a>
-<b>Active Threat Vectors Scanned</b>: SQLi, XSS, CSRF, RCE
-      </pre>
-    </td>
-  </tr>
-</table>
+Are you a developer or security researcher? Decrypt this payload to find the access flag:
+```text
+Ciphertext (Base64): FLAG{ZDN2X3MzY180bjRseXQxY3M=}
+```
+*Tip: Decode the inner text to uncover the core developer credentials!*
 
 ---
 
-### 🛡️ Mission-Critical Technologies
-
-<table align="center" width="100%">
-  <tr>
-    <td valign="top" width="50%">
-      <h4>⚡ Frontend Interfaces</h4>
-      <a href="https://react.dev"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /></a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /></a>
-      <a href="https://tailwindcss.com"><img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" /></a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /></a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /></a>
-    </td>
-    <td valign="top" width="50%">
-      <h4>⚙️ Secure Backend & Databases</h4>
-      <a href="https://fastapi.tiangolo.com"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" /></a>
-      <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
-      <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" /></a>
-      <a href="https://firebase.google.com"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" /></a>
-      <a href="https://www.mysql.com"><img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" /></a>
-      <a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h4>🔒 Cybersecurity & Analytics</h4>
-      <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-      <img src="https://img.shields.io/badge/Nmap-Grey?style=for-the-badge" />
-      <img src="https://img.shields.io/badge/Burp_Suite-FF6600?style=for-the-badge&logo=portswigger&logoColor=white" />
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-    </td>
-    <td valign="top" width="50%">
-      <h4>🧰 Developer Tools</h4>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-    </td>
-  </tr>
-</table>
-
----
-
-### 🛡️ Active Projects Directory
-
-<details open>
-  <summary><b>📂 Expand Project Deployments</b></summary>
-  <br />
-
-  <table width="100%">
-    <tr>
-      <td width="50%" valign="top">
-        <h4>🛡️ <a href="https://github.com/arunkumarmeda27/code-rakshak">Code Rakshak</a></h4>
-        <p><i>AI-Powered Security Analyzer & Code Auditor</i></p>
-        <p>Scans software repositories for zero-day vulnerabilities, logic flaws, and credential leaks. Provides a security compliance score matrix (Strength vs Fairness).</p>
-        <img src="https://img.shields.io/badge/Status-Active%20Shield-00FFCC?style=flat-square" />
-      </td>
-      <td width="50%" valign="top">
-        <h4>🌾 <a href="https://github.com/arunkumarmeda27/namma-raitha">Namma Raitha</a></h4>
-        <p><i>Next-Gen AI Agri-Tech System</i></p>
-        <p>Empowers local Karnataka farmers with satellite-based soil/water telemetry, ML crop recommendations, and an integrated farmer-to-buyer marketplace.</p>
-        <img src="https://img.shields.io/badge/Status-Deployed-00FFCC?style=flat-square" />
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h4>🎓 <a href="https://github.com/arunkumarmeda27/dsce-mini-project">DSCE Project Management</a></h4>
-        <p><i>Full-Stack University Portal</i></p>
-        <p>Streamlined coordination hub for student signups, secure guide assignments, team formulation scripts, and admin progress tracking dashboards.</p>
-        <img src="https://img.shields.io/badge/Status-Completed-blue?style=flat-square" />
-      </td>
-      <td width="50%" valign="top">
-        <h4>🏨 <a href="https://github.com/arunkumarmeda27/Hostel-Management-System">Hostel DBMS Portal</a></h4>
-        <p><i>Data-Driven Resource Allocator</i></p>
-        <p>DBMS solution automating hostel onboarding, student logs, room telemetry, rent calculation, and mess resource tracking.</p>
-        <img src="https://img.shields.io/badge/Status-Completed-blue?style=flat-square" />
-      </td>
-    </tr>
-  </table>
-</details>
-
----
-
-### 📊 Real-Time Telemetry & Stats
+### 📊 Network Metrics & GitHub Activity
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=arunkumarmeda27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00ffcc&icon_color=00ffcc&text_color=94a3b8" alt="GitHub Stats" width="48%" />
@@ -169,7 +105,7 @@
 ---
 
 <div align="center">
-  <img src="https://media.giphy.com/media/26BGD4la5GgG167ja/giphy.gif" width="100" alt="Cyber Signal" />
+  <img src="https://media.giphy.com/media/26BGD4la5GgG167ja/giphy.gif" width="80" alt="Cyber Signal" />
   <br />
-  <sub><i>SYSTEM LOG: SECURE DATA TRANSMISSION ESTABLISHED // DESIGNED FOR THE FUTURE</i></sub>
+  <sub><i>SYSTEM LOG: TUNNEL SECURE // DEPLOYED FROM THE FUTURE</i></sub>
 </div>
