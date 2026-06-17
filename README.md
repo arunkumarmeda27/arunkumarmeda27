@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="./banner.png" alt="Arun Kumar Meda - Tech Banner" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./banner_light.png">
+    <img alt="Arun Kumar Meda - Tech Banner" src="./banner_dark.png" width="100%">
+  </picture>
 </div>
 
 <br />
@@ -92,14 +96,26 @@ Ciphertext (Base64): FLAG{ZDN2X3MzY180bjRseXQxY3M=}
 ### 📊 Network Metrics & GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arunkumarmeda27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00ffcc&icon_color=00ffcc&text_color=94a3b8" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarmeda27&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00ffcc&icon_color=00ffcc&text_color=94a3b8" alt="Top Languages" width="48%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=arunkumarmeda27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00ffcc&icon_color=00ffcc&text_color=94a3b8">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=arunkumarmeda27&show_icons=true&theme=default&hide_border=true&bg_color=f8fafc&title_color=0f766e&icon_color=0f766e&text_color=334155">
+    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=arunkumarmeda27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00ffcc&icon_color=00ffcc&text_color=94a3b8" width="48%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarmeda27&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00ffcc&icon_color=00ffcc&text_color=94a3b8">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarmeda27&layout=compact&theme=default&hide_border=true&bg_color=f8fafc&title_color=0f766e&icon_color=0f766e&text_color=334155">
+    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarmeda27&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00ffcc&icon_color=00ffcc&text_color=94a3b8" width="48%">
+  </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arunkumarmeda27&theme=tokyonight&hide_border=true&background=0f172a&ring=00ffcc&fire=00ffcc&currStreakLabel=00ffcc" alt="GitHub Streak Stats" width="97%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=arunkumarmeda27&theme=tokyonight&hide_border=true&background=0f172a&ring=00ffcc&fire=00ffcc&currStreakLabel=00ffcc">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=arunkumarmeda27&theme=default&hide_border=true&background=f8fafc&ring=0f766e&fire=0f766e&currStreakLabel=0f766e">
+    <img alt="GitHub Streak Stats" src="https://github-readme-streak-stats.herokuapp.com/?user=arunkumarmeda27&theme=tokyonight&hide_border=true&background=0f172a&ring=00ffcc&fire=00ffcc&currStreakLabel=00ffcc" width="97%">
+  </picture>
 </div>
 
 ---
