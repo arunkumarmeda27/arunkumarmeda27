@@ -19,7 +19,7 @@
   <a href="https://orcid.org/0009-0002-4270-8229">
     <img src="https://img.shields.io/badge/ORCID-0009--0002--4270--8229-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID ID" />
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME_HERE">
+  <a href="https://www.linkedin.com/in/arun-kumar-meda-557b051b8/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:arunkumarmeda27@gmail.com">
