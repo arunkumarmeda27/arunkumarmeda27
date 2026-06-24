@@ -2,7 +2,7 @@
 
 <!-- Welcome Section -->
 <p align="left">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=39D353&width=435&lines=Software+Engineer;Full+Stack+Developer;Open+Source+Contributor" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=39D353&width=435&lines=Software+Engineer;Full+Stack+Developer;Cybersecurity+Enthusiast;Data+Analyst;Open+Source+Contributor" alt="Typing SVG" /></a>
 </p>
 
 I am an aspiring software engineer passionate about building modern web applications, contributing to open-source projects, and learning new technologies. 
@@ -40,6 +40,32 @@ I am an aspiring software engineer passionate about building modern web applicat
   </tr>
   <tr>
     <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" />
+      <br />Express
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI" />
+      <br />FastAPI
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
+      <br />Python
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" />
+      <br />Flutter
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" />
+      <br />Firebase
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
+      <br />MongoDB
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
       <br />Git
     </td>
@@ -52,16 +78,16 @@ I am an aspiring software engineer passionate about building modern web applicat
       <br />VS Code
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
-      <br />MongoDB
-    </td>
-    <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
       <br />Postman
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=powershell" width="48" height="48" alt="PowerShell" />
       <br />PowerShell
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
+      <br />MySQL
     </td>
   </tr>
 </table>
@@ -83,10 +109,14 @@ I am an aspiring software engineer passionate about building modern web applicat
 
 ### 🚀 Projects I'm Proud Of
 
-- 💻 **Project Title 1**: A short one-line description of the project.
+- 🌾 **[Namma Raitha](https://github.com/arunkumarmeda27/namma-raitha)**: An AI-powered Agri-Tech platform for Karnataka’s farmers, offering crop recommendations, satellite-based water insights, and a direct Farmer-to-Buyer marketplace.
+  * *Tech Stack:* Flutter, Firebase, Python, AI
+- 🛡️ **[Code Rakshak](https://github.com/arunkumarmeda27/code-rakshak)**: An AI-powered code analysis platform scanning developer code for security vulnerabilities, loopholes, and quality issues with detailed improvement reports.
+  * *Tech Stack:* React, Node.js, Express, Security APIs
+- 🎓 **[DSCE Mini Project Management System](https://github.com/arunkumarmeda27/dsce-mini-project)**: A full-stack university mini-project management system enabling guide allocation, group formation, and automated workflows.
+  * *Tech Stack:* React, FastAPI, Firebase
+- 🏢 **[Hostel Management System](https://github.com/arunkumarmeda27/Hostel-Management-System)**: A DBMS-based web application designed to manage hostel operations, student records, room allocation, and complaints.
   * *Tech Stack:* React, Node.js, Express, MongoDB
-- 📱 **Project Title 2**: A short one-line description of the project.
-  * *Tech Stack:* HTML, CSS, JavaScript
 
 ---
 
@@ -96,9 +126,7 @@ I am an aspiring software engineer passionate about building modern web applicat
   <a href="mailto:medaarun390@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge" />
   </a>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+  <a href="https://linkedin.com/in/arun-kumar-meda-557b051b8" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
   </a>
 </p>
-
-*(Don't forget to replace the `YOUR-LINKEDIN-USERNAME` placeholder with your actual LinkedIn username!)*
