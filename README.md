@@ -1,4 +1,4 @@
-# Hi there, I'm Arun Kumar Meda! 👋
+# Hi there, I'm Arun Kumar Meda! 
 
 <!-- Welcome Section -->
 <p align="left">
