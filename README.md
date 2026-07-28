@@ -97,12 +97,16 @@ I am an aspiring software engineer passionate about building modern web applicat
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=arunkumarmeda27&show_icons=true&theme=tokyonight&count_private=true" alt="Arun's GitHub Stats" height="195" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarmeda27&layout=compact&theme=tokyonight" alt="Top Langs" height="195" />
+  <img src="https://github-readme-stats.vercel.app/api?username=arunkumarmeda27&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Arun's GitHub Stats" height="195" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarmeda27&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" height="195" />
 </p>
 
 <p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arunkumarmeda27&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=arunkumarmeda27&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arunkumarmeda27&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
 </p>
 
 ---
