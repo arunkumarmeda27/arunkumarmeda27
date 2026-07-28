@@ -97,12 +97,12 @@ I am an aspiring software engineer passionate about building modern web applicat
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=arunkumarmeda27&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Arun's GitHub Stats" height="195" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarmeda27&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" height="195" />
+  <img src="https://github-readme-stats.vercel.app/api?username=arunkumarmeda27&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&include_all_commits=true&rank_icon=github" alt="Arun's GitHub Stats" height="195" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarmeda27&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Langs" height="195" />
 </p>
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com/?user=arunkumarmeda27&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://nirzak-streak-stats.vercel.app/?user=arunkumarmeda27&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 
